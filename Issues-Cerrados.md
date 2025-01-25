@@ -1,5 +1,13 @@
 # Issues Cerrados
 
+## #48: Update README.md
+**Creado:** 2025-01-25T18:59:15+00:00
+**Cerrado:** 2025-01-25T18:59:22+00:00
+
+Sin descripción
+
+---
+
 ## #47: corrigiendo workflow wiki 9no intento
 **Creado:** 2025-01-25T18:16:05+00:00
 **Cerrado:** 2025-01-25T18:16:16+00:00
